@@ -1,0 +1,119 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f4f4f4, #e9ecef);
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    background: linear-gradient(135deg,   #2E7D32);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(102, 255, 68, 0.1);
+}
+
+
+
+
+.register-form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 100%;
+    margin-left: 550px;
+}
+.register-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2c3e50;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #e74c3c;
+    outline: none;
+}
+
+
+
+.error-message {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+}
+.btn-register {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #65e961, #367432);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+.btn-register:hover {
+    background: linear-gradient(135deg, #367432, #65e961);
+    transform: translateY(-2px);
+}
+.form-links {
+    text-align: center;
+    margin-top: 20px;
+}
+.form-links a {
+    color: #1abc9c;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 10px;
+}
+.form-links a:hover {
+    text-decoration: underline;
+}
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.btn.btn-outline-dark{
+    margin-left: 5px;
+}

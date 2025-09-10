@@ -1,0 +1,15 @@
+.cuerpo {
+    background-color: rgb(176, 212, 176);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn.btn-outline-dark{
+    margin-left: 5px;
+}
+
+header {
+    background: linear-gradient(135deg,   #2E7D32);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(102, 255, 68, 0.1);
+}
